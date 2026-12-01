@@ -1,0 +1,6 @@
+title: "The Art of Command Line for AI Coding Agents: Claude Code, Codex CLI, Gemini CLI and OpenCode on One Page"
+description: "The art of command line for AI coding agents: one page on using Claude Code, Codex CLI, Gemini CLI and OpenCode in the terminal. Workflow, prompts, AGENTS.md and CLAUDE.md, permissions, sandboxes, headless CI, git worktrees, MCP, hooks and safety."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
